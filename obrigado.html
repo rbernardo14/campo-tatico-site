@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pagamento aprovado — Campo Tático</title>
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#0B0B0C">
+<link rel="icon" href="favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Sora:wght@600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<style>
+.thanks{min-height:100vh;display:flex;flex-direction:column}
+.thanks main{flex:1;display:flex;align-items:center;padding:110px 0 60px;background:radial-gradient(60% 60% at 50% 0%,rgba(198,244,50,.13),transparent 70%)}
+.tbox{max-width:620px;margin:0 auto;text-align:center}
+.tick{width:72px;height:72px;border-radius:50%;border:2px solid var(--lime);color:var(--lime);display:flex;align-items:center;justify-content:center;margin:0 auto 24px;box-shadow:0 0 50px rgba(198,244,50,.25)}
+.tick i{width:34px;height:34px}
+.tbox h1{font-size:clamp(2rem,6vw,3rem);margin-bottom:16px}
+.tbox .lead{margin:0 auto 30px}
+.tsteps{text-align:left;display:grid;gap:12px;margin:0 0 30px}
+.tsteps li{display:flex;gap:14px;align-items:flex-start;background:var(--l1);border:1px solid var(--line);border-radius:16px;padding:16px 18px;color:var(--t80)}
+.tsteps b{flex:none;width:30px;height:30px;border-radius:50%;border:2px solid var(--lime);color:var(--lime);display:flex;align-items:center;justify-content:center;font-family:var(--f-title);font-size:.9rem}
+.tsteps strong{color:var(--white)}
+.tsmall{color:var(--t50);font-size:.9rem}
+.tsys{text-align:left;border:1px solid var(--line);border-radius:16px;padding:18px;margin:0 0 24px;color:var(--t80);font-size:.92rem}
+.tsys h2{font-size:1.05rem;margin-bottom:8px;color:var(--white)}
+.tsys p{margin-top:8px}.tsys strong{color:var(--white)}
+</style>
+</head>
+<body class="thanks">
+<header class="topbar"><div class="wrap topbar-in"><a class="brand" href="index.html"><img src="midia/imagens/logo-campo-tatico.png" width="764" height="128" alt="Campo Tático"></a></div></header>
+<main>
+  <div class="wrap tbox">
+    <div class="tick"><i data-i="check"></i></div>
+    <h1>Pagamento <em>aprovado!</em></h1>
+    <p class="lead">Veja o seu e-mail: enviamos a sua chave e o link para baixar o Campo Tático.</p>
+    <ol class="tsteps">
+      <li><b>1</b><span><strong>Abra o e-mail</strong> com a sua chave de ativação (formato CAMPO-XXXX-XXXX-XXXX) e o link de download.</span></li>
+      <li><b>2</b><span><strong>Baixe e instale.</strong> Windows: dê dois cliques em Campo-Tatico-Windows.exe e o aplicativo se instala sozinho. Mac: abra o .dmg e arraste o Campo Tatico para a pasta Aplicativos.</span></li>
+      <li><b>3</b><span><strong>Digite a chave</strong> na primeira vez que abrir. Precisa de internet só nessa hora; depois funciona sem.</span></li>
+    </ol>
+    <div class="tsys">
+      <h2>O computador pediu uma confirmação?</h2>
+      <p>O aplicativo ainda não tem assinatura digital paga, então isso pode acontecer na primeira vez.</p>
+      <p><strong>Windows:</strong> em “O Windows protegeu o computador”, clique em “Mais informações” e depois em “Executar assim mesmo”.</p>
+      <p><strong>Mac:</strong> feche o aviso (sem mover para o Lixo), vá em Ajustes do Sistema &gt; Privacidade e Segurança, role até Segurança e clique em “Abrir Mesmo Assim” (disponível por cerca de uma hora). Em um Mac mais antigo, clique no aplicativo com o botão direito e escolha Abrir.</p>
+    </div>
+    <p class="tsmall">Não achou o e-mail? Olhe o spam e a aba Promoções. Sua chave vale para um computador, então guarde o e-mail em local seguro.</p>
+    <p class="tsmall" id="sup"></p>
+  </div>
+</main>
+<script src="config.js"></script>
+<script>
+document.querySelector('.tick i').innerHTML='<svg viewBox="0 0 24 24" aria-hidden="true" style="width:100%;height:100%;stroke:currentColor;fill:none;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round"><path d="M20 6 9 17l-5-5"/></svg>';
+document.getElementById('sup').textContent = SUPPORT_EMAIL ? 'Precisa de ajuda? Escreva para ' + SUPPORT_EMAIL + '.' : 'Precisa de ajuda? Use o e-mail de suporte que aparece no recibo da compra.';
+</script>
+</body>
+</html>
