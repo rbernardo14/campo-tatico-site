@@ -1,5 +1,5 @@
 /* ============ CONFIGURAÇÃO (edite aqui; vale para a landing e para a página /obrigado) ============ */
-const CHECKOUT_URL = '#preco';
+const CHECKOUT_URL = 'https://pay.kiwify.com.br/bx0dITV'; // checkout da Kiwify (R$ 29,90, Pix ou cartão em até 3x). Se voltar a '#preco', os botões abrem o aviso "Em breve".
 const PROMO_END_DATE = '';            // ex.: '2026-12-31T23:59:59-03:00'. Vazio = sem contagem regressiva (não inventar urgência).
 const SHOW_TESTIMONIALS = false;      // só ligar com depoimentos reais
 const TESTIMONIALS = [];              // [{texto:'', nome:''}] reais

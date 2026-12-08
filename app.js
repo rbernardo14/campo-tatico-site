@@ -44,7 +44,7 @@ const FAQ = [
     ? 'Sim, há instalador para Mac e para Windows.'
     : 'Há instalador para Mac. A versão para Windows está em validação — fale com a gente antes de comprar se você usa Windows.'],
   ['Preciso de internet?', 'Para baixar o aplicativo e ativar a chave na primeira vez, sim. Depois de ativado, o Campo Tático continua funcionando sem internet.'],
-  ['Onde ficam as minhas táticas?', 'No seu computador. Com Salvar tática e Abrir tática você também guarda cada tática em arquivo.'],
+  ['Onde ficam as minhas táticas?', 'No seu computador. No menu Arquivo, com Salvar tática e Abrir tática, você também guarda cada tática em arquivo.'],
   ['Como recebo o produto?', 'Logo após o pagamento você recebe um e-mail com o link para baixar o aplicativo e a sua chave de ativação.'],
   ['Como instalo no Windows?', 'Dê dois cliques no arquivo Campo-Tatico-Windows.exe: o aplicativo se instala sozinho e abre. O instalador ainda não tem assinatura digital paga; se aparecer “O Windows protegeu o computador”, clique em “Mais informações” e depois em “Executar assim mesmo”.'],
   ['Como instalo no Mac?', 'Abra o arquivo .dmg e arraste o Campo Tatico para a pasta Aplicativos. O aplicativo ainda não tem assinatura paga da Apple; se o Mac bloquear na primeira abertura, feche o aviso (sem mover para o Lixo), vá em Ajustes do Sistema > Privacidade e Segurança, role até Segurança e clique em “Abrir Mesmo Assim”. O botão fica disponível por cerca de uma hora. Em um Mac mais antigo, clique no aplicativo com o botão direito e escolha Abrir.'],
@@ -52,10 +52,11 @@ const FAQ = [
   ['Posso trocar de computador?', 'Pode. No computador antigo, abra Arquivo > Desativar este computador e depois digite a chave no novo. Se perder o acesso ao antigo, fale com a gente.'],
   ['Como posso pagar?', 'Por Pix ou cartão de crédito (em até 3x). Não há boleto, porque a chave é enviada assim que o pagamento é aprovado.'],
   ['Tem mensalidade?', 'Não. O pagamento é único.'],
-  ['Posso usar a logo do meu clube?', 'Pode. Clique em Escolher logo, envie a imagem e o fundo é removido automaticamente.'],
+  ['Posso usar a logo do meu clube?', 'Pode. No menu Campo, clique em Escolher logo, envie a imagem e o fundo é removido automaticamente.'],
   ['Consigo gerar vídeo da jogada?', 'Sim. Em Animação você cria os frames e usa Baixar vídeo para exportar em MP4. Para imagem, use Baixar PNG.'],
+  ['Tem treinos prontos?', 'Sim, são 13, no botão Treinos: rondo, jogo posicional, campo reduzido, ataque contra defesa, bola parada e outros. Cada um abre com explicação e animação, e você volta ao seu campo quando quiser. Medidas e tempos são sugestões.'],
   ['O que dá para desenhar no campo?', 'Seta, traço reto, tracejado, seta tracejada, quadrado, retângulo, triângulo e textos.'],
-  ['O campo é verde ou branco?', 'O aplicativo abre no gramado verde. A prancheta branca pode ser escolhida durante o uso.'],
+  ['O campo é verde ou branco?', 'O aplicativo abre no gramado verde. No menu Campo você pode escolher o gramado sem linhas ou a prancheta branca.'],
   ['E as atualizações?', 'O Campo Tático abre a versão mais recente quando há internet.'],
   ['Preciso saber de informática?', 'Não. É só arrastar jogadores, bola e objetos.'],
   ['Quero tirar uma dúvida antes de comprar.', (SUPPORT_EMAIL ? `Fale com a gente: ${SUPPORT_EMAIL}.` : 'Fale com a gente pelo e-mail de suporte que aparece na página de compra.')]
@@ -217,7 +218,7 @@ if (!reduce && matchMedia('(hover:hover) and (min-width:980px)').matches) {
 /* ============ DEMONSTRAÇÃO ============ */
 (function demo() {
   const tabs = $$('.tab'), slides = $$('#stage .slide'), stage = $('#stage');
-  const names = ['animacao', 'sem-bola', 'circuito', 'logo'];
+  const names = ['animacao', 'sem-bola', 'treinos', 'logo'];
   let cur = 0, timer = null, started = false;
   function setBar(i, k) { $('.bar b', tabs[i]).style.width = (k * 100) + '%'; }
   function go(i, user) {
